@@ -13,6 +13,8 @@
  "pastepatch": ["React", "Preview a spreadsheet paste, review conflicts and apply selected cell changes in React.", "react typescript clipboard spreadsheet tsv data-grid react-component"],
  "errortrail": ["React", "Take users from a validation summary to the invalid field, even inside a collapsed panel or hidden tab.", "react typescript forms validation accessibility react-component focus-management"],
  "follow-the-click": ["Skills", "An agent skill for tracing a UI action from its handler through the write path to the next reload.", "agent-skills coding-agents debugging code-review frontend developer-tools"],
+ "one-shot-rewind": ["Skills", "Turn a conversation full of revisions into one self-contained prompt for a fresh session.", "agent-skills coding-agents prompt-engineering prompts developer-tools"],
+ "repro-slice": ["Skills", "An agent skill for turning an application bug into a small reproduction candidate with a one-change control and a draft issue.", "agent-skills coding-agents debugging bug-report minimal-reproduction developer-tools"]
 }
 
   const github = 'https://github.com/XRS0/'
@@ -37,11 +39,13 @@
     pastepatch: ['PastePatch', 'A spreadsheet paste preview includes replacements, additions and a cleared cell', 'See which cells a paste would replace, fill or clear. Skip blank values when needed, then commit the reviewed matrix in a single callback.'],
     errortrail: ['ErrorTrail', 'An error summary reveals a ZIP code field in a collapsed section', 'Turn validation errors into working shortcuts. Open a hidden tab, expand the right section and move focus to the invalid field as soon as it mounts.'],
     'follow-the-click': ['follow-the-click', 'Two Save buttons have different effects after refresh', 'Ask your coding agent what the next page load will actually show. Follow one action from the click handler to the write, the success message and the next read.'],
+    'one-shot-rewind': ['one-shot-rewind', 'Several rounds of edits condensed into a standalone request', 'Give a coding agent a conversation you choose. Get a fresh prompt that keeps the final requirements and lists the inputs needed to repeat the work.'],
+    'repro-slice': ['repro-slice', 'A small reproduction and a control differ in a single value', 'Turn a symptom and a code excerpt into a small example with invented inputs. Compare it with a one-change control and use the proposed issue draft.'],
   }
   const showcase = [
-    'evd', 'whyexec', 'windowfind', 'wallpick', 
+    'evd', 'whyexec', 'windowfind', 'wallpick', 'one-shot-rewind',
     'pastepatch', 'typewit', 'jsoncap', 'follow-the-click',
-    'errortrail', 'gomissing', 'stillfile', 
+    'errortrail', 'gomissing', 'stillfile', 'repro-slice',
   ]
   const projects = showcase.map(id => {
     const [type, description, tags] = catalog[id]
