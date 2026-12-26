@@ -60,7 +60,7 @@ I build **Go** services on **Linux**, self-hosted apps and tools for developers.
 | Command line | [whyexec](https://github.com/XRS0/whyexec) · [typewit](https://github.com/XRS0/typewit) · [gomissing](https://github.com/XRS0/gomissing) |
 | Go libraries | [jsoncap](https://github.com/XRS0/jsoncap) · [stillfile](https://github.com/XRS0/stillfile) · [wallpick](https://github.com/XRS0/wallpick) · [go-casket](https://github.com/XRS0/go-casket) |
 | React components | [WindowFind](https://github.com/XRS0/windowfind) · [PastePatch](https://github.com/XRS0/pastepatch) · [ErrorTrail](https://github.com/XRS0/errortrail) |
-| Agent skills | [follow-the-click](https://github.com/XRS0/follow-the-click) |
+| Agent skills | [follow-the-click](https://github.com/XRS0/follow-the-click) · [one-shot-rewind](https://github.com/XRS0/one-shot-rewind) · [repro-slice](https://github.com/XRS0/repro-slice) |
 
 **[Browse six live demos](https://xrs0.github.io/XRS0/)** &nbsp; · &nbsp; [Terminal reports](https://xrs0.github.io/XRS0/#cli) &nbsp; · &nbsp; [React playgrounds](https://xrs0.github.io/XRS0/#react)
 
