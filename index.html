@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#1c1c1c">
+  <meta name="description" content="Explore XRS0’s self-hosted media app, command-line tools, Go libraries, React components and agent skills. Open a demo or copy an install command.">
+  <title>XRS0 / Open source</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">Skip to projects</a>
+  <div class="shell">
+    <aside id="rail" class="surface" aria-label="Project navigation">
+      <div class="identity">
+        <a href="#all" aria-label="XRS0, all projects"><img src="./favicon.svg" width="30" height="30" alt=""> <span>XRS0</span></a>
+        <button id="collapse" class="icon" type="button" aria-label="Collapse navigation" title="Collapse navigation" aria-expanded="true" data-icon="panel"></button>
+      </div>
+      <nav id="categories" aria-label="Filter by category"></nav>
+      <section id="shortcuts" aria-labelledby="shortcuts-heading">
+        <h2 id="shortcuts-heading">Live demos</h2>
+        <div id="demos"></div>
+      </section>
+      <a class="profile" href="https://github.com/XRS0" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+        <span data-icon="github"></span><span class="profile-label">GitHub profile</span><span data-icon="upRight"></span>
+      </a>
+    </aside>
+    <header>
+      <div class="head">
+        <h1><a href="https://github.com/XRS0" target="_blank" rel="noopener noreferrer">XRS0</a><span>/</span>Open source</h1>
+        <a class="mobile-profile surface icon" href="https://github.com/XRS0" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" data-icon="github"></a>
+      </div>
+      <div class="tools">
+        <div role="search" class="search surface">
+          <span data-icon="search"></span>
+          <input id="query" type="search" placeholder="Search projects" aria-label="Search projects" aria-keyshortcuts="/" autocomplete="off" spellcheck="false">
+          <kbd aria-hidden="true">/</kbd>
+          <button type="button" class="icon" id="clear" aria-label="Clear search" data-icon="close" hidden></button>
+        </div>
+        <div class="segments surface" role="group" aria-label="Project layout">
+          <button type="button" class="icon" aria-label="Grid view" aria-pressed="true" title="Grid view" data-layout="grid" data-icon="grid"></button>
+          <button type="button" class="icon" aria-label="List view" aria-pressed="false" title="List view" data-layout="list" data-icon="list"></button>
+        </div>
+      </div>
+    </header>
+    <main id="catalog" tabindex="-1">
+      <p class="sr" id="status" role="status" aria-live="polite"></p>
+      <div id="projects"></div>
+      <section id="empty" hidden>
+        <span data-icon="search"></span>
+        <h2>No matches</h2>
+        <p>Try a different name, feature or language.</p>
+        <button class="action primary" type="button" id="reset">Show all projects</button>
+      </section>
+      <noscript><p>Enable JavaScript to browse this collection or <a href="https://github.com/XRS0?tab=repositories">open the repositories on GitHub</a>.</p></noscript>
+    </main>
+  </div>
+  <dialog id="detail" class="surface" aria-labelledby="project-title" aria-describedby="project-description">
+    <div class="detail-body">
+      <div class="modal-head">
+        <div id="project-meta"></div>
+        <div class="steppers">
+          <button type="button" id="previous" class="icon" data-icon="back" title="Previous project" aria-label="Previous project"></button>
+          <button type="button" id="next" class="icon" data-icon="next" title="Next project" aria-label="Next project"></button>
+          <button type="button" id="close" class="icon" data-icon="close" autofocus title="Close" aria-label="Close project"></button>
+        </div>
+      </div>
+      <h2 id="project-title"></h2>
+      <p id="project-description"></p>
+      <div id="preview"></div>
+      <div class="instruction">
+        <h3 id="install-label">Install</h3>
+        <div class="cmd">
+          <code id="command"></code>
+          <button type="button" class="icon" id="copy" aria-label="Copy install command" title="Copy install command" data-icon="copy"></button>
+        </div>
+        <span role="status" id="copy-status"></span>
+      </div>
+      <div id="links"></div>
+    </div>
+  </dialog>
+</body>
+</html>

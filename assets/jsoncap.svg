@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="376" viewBox="0 0 1200 376" role="img" aria-labelledby="title desc">
+  <title id="title">Packing JSON under a nine-byte limit</title>
+  <desc id="desc">The strings a and b fill a nine-byte array including brackets, quotation marks, and one comma. The remaining string c takes five bytes in a second array.</desc>
+  <defs>
+    <linearGradient id="ocean" x2="1" y2="1">
+      <stop stop-color="#102c46"/>
+      <stop offset="1" stop-color="#061427"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#699ebc" opacity=".17"/>
+    </pattern>
+    <path id="slot" d="M0 0h54v62H0z"/>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill:#f3f9ff }
+      .label { font-size:17px; font-weight:600; letter-spacing:2.5px; fill:#b4cfe4 }
+      .code { font: 600 30px 'SFMono-Regular', Consolas, monospace; text-anchor:middle }
+      .bytes { font: 600 24px 'SFMono-Regular', Consolas, monospace; text-anchor:end }
+      .token { fill:#143e50; stroke:#248a94 }
+      .punct { fill:#293b52; stroke:#617b93 }
+      .empty { stroke:#456079; stroke-dasharray:5 5; fill:none }
+      .aqua { fill:#6ff0de }
+      .sand { fill:#ffcf80 }
+    </style>
+  </defs>
+  <rect width="1200" height="376" rx="18" fill="url(#ocean)"/>
+  <rect width="1200" height="376" rx="18" fill="url(#grid)"/>
+  <text x="46" y="52" font-size="29" font-weight="600">Every byte counts</text>
+  <text x="1154" y="50" text-anchor="end" class="label">MAXBYTES  /  9</text>
+  <path d="M46 78H1154" stroke="#37516b"/>
+  <text x="46" y="176" class="label">INPUT STREAM</text>
+  <g transform="translate(46 198)">
+    <g class="token">
+      <rect width="80" height="62" rx="8"/>
+      <rect x="94" width="80" height="62" rx="8"/>
+      <rect x="188" width="80" height="62" rx="8"/>
+    </g>
+    <g class="code">
+      <text x="40" y="41">"a"</text>
+      <text x="134" y="41">"b"</text>
+      <text x="228" y="41">"c"</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#71dccf" stroke-width="2">
+    <path d="M334 229H360Q374 229 374 215V176Q374 161 389 161H427M360 229Q374 229 374 243V282Q374 297 389 297H427"/>
+    <path d="m419 153 8 8-8 8m0 120 8 8-8 8"/>
+  </g>
+  <circle cx="371" cy="229" r="4" fill="#71dccf"/>
+  <text x="456" y="116" class="label">ARRAY 01</text>
+  <text x="456" y="252" class="label">ARRAY 02</text>
+  <g transform="translate(456 130)">
+    <g class="punct">
+      <use href="#slot"/><use href="#slot" x="248"/><use href="#slot" x="496"/>
+    </g>
+    <g class="token">
+      <use href="#slot" x="62"/><use href="#slot" x="124"/><use href="#slot" x="186"/>
+      <use href="#slot" x="310"/><use href="#slot" x="372"/><use href="#slot" x="434"/>
+    </g>
+    <g class="code">
+      <text x="27" y="41" class="sand">[</text>
+      <text x="89" y="41">"</text><text x="151" y="41" class="aqua">a</text><text x="213" y="41">"</text>
+      <text x="275" y="41" class="sand">,</text>
+      <text x="337" y="41">"</text><text x="399" y="41" class="aqua">b</text><text x="461" y="41">"</text>
+      <text x="523" y="41" class="sand">]</text>
+    </g>
+    <text class="bytes aqua" x="698" y="40">9 / 9 B</text>
+  </g>
+  <g transform="translate(456 266)">
+    <g class="punct">
+      <use href="#slot"/><use href="#slot" x="248"/>
+    </g>
+    <g class="token">
+      <use href="#slot" x="62"/><use href="#slot" x="124"/><use href="#slot" x="186"/>
+    </g>
+    <g class="empty">
+      <use href="#slot" x="310"/><use href="#slot" x="372"/><use href="#slot" x="434"/><use href="#slot" x="496"/>
+    </g>
+    <g class="code">
+      <text x="27" y="41" class="sand">[</text>
+      <text x="89" y="41">"</text><text x="151" y="41" class="aqua">c</text><text x="213" y="41">"</text>
+      <text x="275" y="41" class="sand">]</text>
+    </g>
+    <text class="bytes" x="698" y="40">5 / 9 B</text>
+  </g>
+</svg>
