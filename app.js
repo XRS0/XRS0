@@ -3,18 +3,18 @@
   const catalog =
 {
  "evd": ["Apps", "Host your own media library and watch together in rooms that keep playback in sync.", "edge video deck evd self-hosted media video library sync playback watch parties rooms go react ffmpeg"],
- "whyexec": ["CLI", "Follow a broken command through PATH, symlinks and shebangs to the missing interpreter. No execution required.", "go cli debugging path shebang symlink terminal linux macos developer-tools"],
- "typewit": ["CLI", "Spot mixed types in JSON Lines and extract a two-line synthetic example without copying the original values.", "go cli jsonl json-lines ndjson debugging data-quality developer-tools"],
- "gomissing": ["CLI", "Find out why Go skipped a source file. See how file names, build tags, GOOS, GOARCH and cgo change the answer.", "go golang cli build-tags cross-compilation cgo debugging developer-tools"],
- "jsoncap": ["Go", "Batch a Go iterator into JSON arrays that fit an exact byte budget, including commas and brackets.", "go golang iterators json batching streaming api"],
- "stillfile": ["Go", "Keep the last valid configuration in memory through partial writes and atomic file replacements in Go.", "go golang configuration hot-reload file-watcher config"],
- "wallpick": ["Go", "Resolve local clock readings to every matching instant. Handle skipped and repeated times without guessing the DST offset.", "go golang time timezone daylight-saving-time scheduling"],
- "windowfind": ["React", "Find and highlight text across a virtualized React list. Jump straight to matches outside the DOM.", "react typescript virtualization search react-component accessibility virtual-list"],
- "pastepatch": ["React", "Preview a spreadsheet paste, review conflicts and apply selected cell changes in React.", "react typescript clipboard spreadsheet tsv data-grid react-component"],
- "errortrail": ["React", "Take users from a validation summary to the invalid field, even inside a collapsed panel or hidden tab.", "react typescript forms validation accessibility react-component focus-management"],
- "follow-the-click": ["Skills", "An agent skill for tracing a UI action from its handler through the write path to the next reload.", "agent-skills coding-agents debugging code-review frontend developer-tools"],
- "one-shot-rewind": ["Skills", "Turn a conversation full of revisions into one self-contained prompt for a fresh session.", "agent-skills coding-agents prompt-engineering prompts developer-tools"],
- "repro-slice": ["Skills", "An agent skill for turning an application bug into a small reproduction candidate with a one-change control and a draft issue.", "agent-skills coding-agents debugging bug-report minimal-reproduction developer-tools"]
+ "whyexec": ["CLI", "Follow a command through PATH, symlinks and interpreter lines. Spot the copy that hides a working one.", "go cli debugging path shebang symlink terminal linux macos developer-tools"],
+ "typewit": ["CLI", "Find mixed types and missing fields in JSON Lines. Extract two synthetic records to illustrate the problem.", "go cli jsonl json-lines ndjson debugging data-quality developer-tools"],
+ "gomissing": ["CLI", "Compare two Go builds and see which file names, tags or cgo settings change the selection.", "go golang cli build-tags cross-compilation cgo debugging developer-tools"],
+ "jsoncap": ["Go", "Pack a Go iterator into JSON requests that fit a byte budget. Track exactly where to resume an export.", "go golang iterators json batching streaming api"],
+ "stillfile": ["Go", "Keep the last valid configuration while a file is being rewritten. Validate the next snapshot before publishing it.", "go golang configuration hot-reload file-watcher config"],
+ "wallpick": ["Go", "Resolve missing and repeated local times. Schedule a daily job across daylight saving changes.", "go golang time timezone daylight-saving-time scheduling"],
+ "windowfind": ["React", "Search a virtualized React list by word or phrase. Jump to matching rows before they mount.", "react typescript virtualization search react-component accessibility virtual-list"],
+ "pastepatch": ["React", "Review a spreadsheet paste cell by cell. Protect data, apply selected edits and undo the change.", "react typescript clipboard spreadsheet tsv data-grid react-component"],
+ "errortrail": ["React", "Focus the next invalid field in a React form, even inside a hidden tab or a collapsed section.", "react typescript forms validation accessibility react-component focus-management"],
+ "follow-the-click": ["Skills", "Trace a button through its handler, write path and next reload. See when the success message appears.", "agent-skills coding-agents debugging code-review frontend developer-tools"],
+ "one-shot-rewind": ["Skills", "Turn a finished conversation into a single prompt for a fresh build, a reusable template or a patch.", "agent-skills coding-agents prompt-engineering prompts developer-tools"],
+ "repro-slice": ["Skills", "Reduce a bug report to a small example with synthetic inputs, a control case and a draft issue.", "agent-skills coding-agents debugging bug-report minimal-reproduction developer-tools"]
 }
 
   const github = 'https://github.com/XRS0/'
@@ -29,18 +29,18 @@
   ]
   const detail = {
     evd: ['Edge Video Deck', 'EVD, Edge Video Deck', 'Run a media library on your own server. Open a shared room to watch the same video in sync with other viewers. Built with Go, React and FFmpeg.'],
-    whyexec: ['whyexec', 'A launcher points to a missing interpreter', 'Follow the links from an executable to the Python interpreter it needs. Inspect a launch failure without running the command.'],
-    typewit: ['typewit', 'A JSON field changes from number to string', 'Find the first occurrence of each type in a JSON Lines file. Export a minimal example that preserves field names and replaces the original values.'],
-    gomissing: ['gomissing', 'Go source files grouped by the rules that exclude them', 'Inspect a directory of Go files without compiling it. Change the target platform, build tags or cgo setting to see which files become eligible.'],
-    jsoncap: ['jsoncap', 'Three strings split into two valid JSON request bodies', 'Pack a stream of Go values into complete JSON arrays. A nine-byte budget fits two one-letter strings, including brackets, commas and quotation marks.'],
-    stillfile: ['stillfile', 'The previous configuration remains available during an invalid update', 'Keep serving the last valid snapshot while an editor rewrites your configuration. Publish the next version after stable reads and successful validation.'],
-    wallpick: ['wallpick', 'The same clock reading maps to different UTC instants in Berlin', 'A local time can happen twice or disappear entirely. Pass in a date, clock reading and time zone to get every matching UTC instant.'],
-    windowfind: ['WindowFind', 'A message search jumps through 50,000 log entries', 'Find a message in a virtualized React list before its row mounts. Step through results with Enter and Shift + Enter while the list handles its own scrolling.'],
-    pastepatch: ['PastePatch', 'A spreadsheet paste preview includes replacements, additions and a cleared cell', 'See which cells a paste would replace, fill or clear. Skip blank values when needed, then commit the reviewed matrix in a single callback.'],
-    errortrail: ['ErrorTrail', 'An error summary reveals a ZIP code field in a collapsed section', 'Turn validation errors into working shortcuts. Open a hidden tab, expand the right section and move focus to the invalid field as soon as it mounts.'],
-    'follow-the-click': ['follow-the-click', 'Two Save buttons have different effects after refresh', 'Ask your coding agent what the next page load will actually show. Follow one action from the click handler to the write, the success message and the next read.'],
-    'one-shot-rewind': ['one-shot-rewind', 'Several rounds of edits condensed into a standalone request', 'Give a coding agent a conversation you choose. Get a fresh prompt that keeps the final requirements and lists the inputs needed to repeat the work.'],
-    'repro-slice': ['repro-slice', 'A small reproduction and a control differ in a single value', 'Turn a symptom and a code excerpt into a small example with invented inputs. Compare it with a one-change control and use the proposed issue draft.'],
+    whyexec: ["whyexec", "The interpreter trace for three launchers in PATH", "A script can exist and still fail with “No such file or directory.” Follow PATH, symlinks and the shebang to the missing interpreter without running the script."],
+    typewit: ["typewit", "A JSON Lines profile of the order subtree with separate missing and null counts", "Scan JSON Lines once to find the first example of each type. Export a pair of synthetic records that preserve the field path and replace the original values."],
+    gomissing: ["gomissing", "Four Go files compared under two target configurations", "Compare two Go build configurations in one table. See which file names, build tags and cgo settings change the selection before you start a build."],
+    jsoncap: ["jsoncap", "Raising the byte budget packs five cities into two requests, then lets an oversized record through.", "Pack a Go iterator into complete JSON arrays. The byte limit includes commas, brackets and escaping. Each batch carries the input range it covers."],
+    stillfile: ["stillfile", "Two reads reject 96 workers and preserve version one. Two valid reads publish eight workers as version two.", "A file can disappear, contain half a JSON document or fail validation during a save. Readers keep the last valid snapshot until the replacement settles."],
+    wallpick: ["wallpick", "Berlin has two, zero or one matching instants. Lord Howe repeats half an hour and Apia skips a day.", "Map a local date and clock reading to every matching UTC instant. A scheduler can ask for clarification, skip a gap or choose a specific occurrence."],
+    windowfind: ["WindowFind", "WindowFind jumps across 50,000 log entries and narrows retry matches by case and whole words.", "WindowFind searches the strings behind a virtualized list. Your virtualizer scrolls to the result, and the matching text lights up when the row appears."],
+    pastepatch: ["PastePatch", "Skip blank cells, exclude C3, apply eight changes, undo the paste and redo it.", "Preview spreadsheet edits in React. Protect cells, skip blanks and choose individual changes before committing the new matrix."],
+    errortrail: ["ErrorTrail", "An error summary reveals a ZIP code field and a billing email before the form is saved.", "A React validation summary can lead to a field inside a hidden tab or a collapsed section. ErrorTrail waits for the input to mount, then moves focus to it."],
+    'follow-the-click': ["follow-the-click", "Switch between a lost draft, an export job and a theme preference, then copy a trace request.", "Give a coding agent one control and the relevant source. Follow the event handler, the success message, the write and the next page load."],
+    'one-shot-rewind': ["one-shot-rewind", "A prompt builder switches from an exact replay to a reusable template and a patch request.", "Turn a finished conversation into one request for a fresh session. Keep final decisions, resolve corrections and name the files the next agent will need."],
+    'repro-slice': ["repro-slice", "The builder prepares a comparison for a JSON import, focus timing and locale-specific number parsing.", "Give an agent the symptom and a short code excerpt. Get a reproduction candidate with synthetic inputs, a one-change control and a draft issue for the maintainer."],
   }
   const showcase = [
     'evd', 'whyexec', 'windowfind', 'wallpick', 'one-shot-rewind',
@@ -51,20 +51,21 @@
     const [type, description, tags] = catalog[id]
     const [name, alt, overview] = detail[id]
     const group = groups.find(item => item.type === type)
-    const version = type === 'Apps' ? '' : type === 'CLI' ? 'v0.2.0' : 'v0.1.0'
+    const version = type === 'Apps' ? '' : type === 'CLI' ? 'v0.3.0' : 'v0.2.0'
     const repo = github + (id === 'evd' ? 'Evd' : id)
     const release = version ? repo + '/releases/tag/' + version : ''
-    const demo = ['React', 'CLI'].includes(type) ? pages + id + '/' : ''
-    const extension = { React: 'gif', CLI: 'png', Apps: 'webp' }[type] || 'svg'
+    const demoLabel = { CLI: 'Open report', Skills: 'Build prompt', Go: 'Playground', React: 'Live demo' }[type]
+    const demo = ['React', 'CLI', 'Go', 'Skills'].includes(type) ? pages + id + '/' : ''
+    const extension = { React: 'gif', Go: 'gif', Skills: 'gif', CLI: 'png', Apps: 'webp' }[type] || 'svg'
     const install = {
       CLI: 'go install github.com/XRS0/' + id + '@' + version,
       Go: 'go get github.com/XRS0/' + id + '@' + version,
       React: 'npm install ' + repo + '/releases/download/' + version + '/xrs0-' + id + '-' + version.slice(1) + '.tgz',
       Skills: 'npx skills add XRS0/' + id + ' --skill ' + id,
     }[type]
-    const text = id === 'pastepatch' ? 'Review spreadsheet changes, skip blank cells and apply the paste in one step.' : description
+    const text = description
     return {
-      id, name, alt, text, overview, type, group, version, repo, release, demo, install,
+      id, name, alt, text, overview, type, group, version, repo, release, demo, demoLabel, install,
       cover: './assets/' + id + '.webp',
       preview: './assets/' + id + '.' + extension,
       index: [id, name, tags, text, overview, group.heading, group.label].join(' ').toLowerCase(),
@@ -160,7 +161,7 @@
     buttons.set(section.type, item)
   }
 
-  for (const project of projects.filter(p => p.demo)) {
+  for (const project of projects.filter(p => p.demo).slice(0, 6)) {
     const item = link(project.demo, '', null, 'shortcut')
     item.setAttribute('aria-label', 'Live demo of ' + project.name)
     item.append(icon(project.group.icon), element('span', '', project.name), icon('upRight'))
@@ -195,8 +196,8 @@
     repo.setAttribute('aria-label', project.name + ' on GitHub')
     actions.append(repo)
     if (project.demo || project.release) {
-      const action = project.demo ? link(project.demo, 'Live demo', 'play') : link(project.release, 'Release', 'tag')
-      action.setAttribute('aria-label', (project.demo ? 'Live demo of ' : 'Release of ') + project.name)
+      const action = project.demo ? link(project.demo, project.demoLabel, 'play') : link(project.release, 'Release', 'tag')
+      action.setAttribute('aria-label', (project.demo ? project.demoLabel + ' · ' : 'Release of ') + project.name)
       actions.append(action)
     }
     article.append(cover, body, actions)
@@ -289,7 +290,7 @@
     if (project.version) meta.append(element('span', '', project.version))
     byId('project-title').textContent = project.name
     byId('project-description').textContent = project.overview
-    const still = project.type === 'React' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const still = project.preview.endsWith('.gif') && window.matchMedia('(prefers-reduced-motion: reduce)').matches
     const sample = image(still ? project.cover : project.preview, still ? project.name + ' cover' : project.alt)
     const preview = byId('preview')
     if (project.demo) {
@@ -307,7 +308,7 @@
     const links = byId('links')
     links.replaceChildren(link(project.repo, 'GitHub', 'github', 'action' + (project.demo ? '' : ' primary')))
     if (project.release) links.append(link(project.release, 'Release', 'tag', 'action'))
-    if (project.demo) links.append(link(project.demo, 'Live demo', 'play', 'action primary'))
+    if (project.demo) links.append(link(project.demo, project.demoLabel, 'play', 'action primary'))
     byId('next').disabled = byId('previous').disabled = visible.length < 2
     document.title = project.name + ' / XRS0'
     if (!dialog.open) dialog.showModal()
